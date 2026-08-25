@@ -1,0 +1,1017 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "code": "GK",
+      "description": "Odds and ends worth knowing.",
+      "quizzes": [
+        {
+          "id": "world-facts",
+          "title": "World Facts Challenge",
+          "description": "Landmarks, records, culture, and everyday knowledge.",
+          "duration": 300,
+          "questions": [
+            {
+              "question": "What is the tallest mountain above sea level on Earth?",
+              "options": [
+                "K2",
+                "Mount Kilimanjaro",
+                "Mount Everest",
+                "Denali"
+              ],
+              "answer": 2,
+              "explanation": "Mount Everest reaches about 8,849 metres above sea level.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which country is home to the ancient city of Petra?",
+              "options": [
+                "Egypt",
+                "Jordan",
+                "Greece",
+                "Turkey"
+              ],
+              "answer": 1,
+              "explanation": "Petra is a famous archaeological city in modern-day Jordan.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which ocean is the largest?",
+              "options": [
+                "Atlantic Ocean",
+                "Indian Ocean",
+                "Pacific Ocean",
+                "Arctic Ocean"
+              ],
+              "answer": 2,
+              "explanation": "The Pacific Ocean covers more area than any other ocean.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "How many sides does a standard hexagon have?",
+              "options": [
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "answer": 1,
+              "explanation": "A hexagon is a six-sided polygon.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which instrument measures atmospheric pressure?",
+              "options": [
+                "Thermometer",
+                "Barometer",
+                "Hygrometer",
+                "Anemometer"
+              ],
+              "answer": 1,
+              "explanation": "A barometer measures atmospheric pressure.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "Which language has the most native speakers worldwide?",
+              "options": [
+                "English",
+                "Spanish",
+                "Mandarin Chinese",
+                "Arabic"
+              ],
+              "answer": 2,
+              "explanation": "Mandarin Chinese has the largest number of native speakers.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "Which planet is commonly called the Red Planet?",
+              "options": [
+                "Venus",
+                "Mars",
+                "Jupiter",
+                "Mercury"
+              ],
+              "answer": 1,
+              "explanation": "Iron-rich dust on Mars gives its surface a reddish appearance.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is the chemical symbol for gold?",
+              "options": [
+                "Ag",
+                "Gd",
+                "Au",
+                "Go"
+              ],
+              "answer": 2,
+              "explanation": "Au comes from the Latin word aurum, meaning gold.",
+              "difficulty": "Easy"
+            }
+          ]
+        },
+        {
+          "id": "everyday-smarts",
+          "title": "Everyday Smarts",
+          "description": "A mixed round of practical facts and common knowledge.",
+          "duration": 240,
+          "questions": [
+            {
+              "question": "How many minutes are in two hours?",
+              "options": [
+                "60",
+                "90",
+                "120",
+                "180"
+              ],
+              "answer": 2,
+              "explanation": "Two hours contain 2 × 60 = 120 minutes.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which device is designed to measure temperature?",
+              "options": [
+                "Compass",
+                "Thermometer",
+                "Barometer",
+                "Caliper"
+              ],
+              "answer": 1,
+              "explanation": "A thermometer measures temperature.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which shape has no corners?",
+              "options": [
+                "Triangle",
+                "Square",
+                "Circle",
+                "Pentagon"
+              ],
+              "answer": 2,
+              "explanation": "A circle has a continuous curved boundary and no corners.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which material is typically attracted to a magnet?",
+              "options": [
+                "Iron",
+                "Glass",
+                "Rubber",
+                "Wood"
+              ],
+              "answer": 0,
+              "explanation": "Iron is ferromagnetic and is strongly attracted to magnets.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What does a red traffic light normally mean?",
+              "options": [
+                "Go",
+                "Slow down",
+                "Stop",
+                "Turn around"
+              ],
+              "answer": 2,
+              "explanation": "A red traffic light signals traffic to stop.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which vitamin is commonly associated with sunlight exposure?",
+              "options": [
+                "Vitamin A",
+                "Vitamin B12",
+                "Vitamin C",
+                "Vitamin D"
+              ],
+              "answer": 3,
+              "explanation": "Sunlight helps the skin synthesize vitamin D.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which unit is used to measure mass in the metric system?",
+              "options": [
+                "Kilogram",
+                "Litre",
+                "Metre",
+                "Second"
+              ],
+              "answer": 0,
+              "explanation": "The kilogram is the SI base unit of mass.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "At sea level, water boils at approximately what temperature?",
+              "options": [
+                "50°C",
+                "75°C",
+                "100°C",
+                "150°C"
+              ],
+              "answer": 2,
+              "explanation": "At standard atmospheric pressure, water boils at 100°C.",
+              "difficulty": "Easy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "code": "SCI",
+      "description": "Matter, energy, life, and everything between.",
+      "quizzes": [
+        {
+          "id": "science-core",
+          "title": "Science Core",
+          "description": "A balanced science round across physics, chemistry, and biology.",
+          "duration": 300,
+          "questions": [
+            {
+              "question": "What is the basic unit of life?",
+              "options": [
+                "Atom",
+                "Cell",
+                "Tissue",
+                "Organ"
+              ],
+              "answer": 1,
+              "explanation": "The cell is the smallest unit capable of carrying out life processes.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which gas do plants primarily take in during photosynthesis?",
+              "options": [
+                "Oxygen",
+                "Nitrogen",
+                "Carbon dioxide",
+                "Hydrogen"
+              ],
+              "answer": 2,
+              "explanation": "Plants use carbon dioxide, water, and light to make sugars during photosynthesis.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What force pulls objects toward Earth?",
+              "options": [
+                "Friction",
+                "Magnetism",
+                "Gravity",
+                "Buoyancy"
+              ],
+              "answer": 2,
+              "explanation": "Gravity is the attractive force between masses and pulls objects toward Earth.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is the pH of a neutral solution at room temperature?",
+              "options": [
+                "0",
+                "5",
+                "7",
+                "14"
+              ],
+              "answer": 2,
+              "explanation": "A neutral aqueous solution has a pH of about 7 at room temperature.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which organ pumps blood around the human body?",
+              "options": [
+                "Lung",
+                "Liver",
+                "Heart",
+                "Kidney"
+              ],
+              "answer": 2,
+              "explanation": "The heart contracts rhythmically to circulate blood.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which state of matter has a fixed volume but no fixed shape?",
+              "options": [
+                "Solid",
+                "Liquid",
+                "Gas",
+                "Plasma"
+              ],
+              "answer": 1,
+              "explanation": "Liquids keep a definite volume while taking the shape of their container.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is the speed of light in vacuum closest to?",
+              "options": [
+                "3,000 km/s",
+                "30,000 km/s",
+                "300,000 km/s",
+                "3,000,000 km/s"
+              ],
+              "answer": 2,
+              "explanation": "Light travels at about 299,792 kilometres per second in vacuum.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "Which molecule carries most genetic information in living organisms?",
+              "options": [
+                "ATP",
+                "DNA",
+                "Glucose",
+                "Hemoglobin"
+              ],
+              "answer": 1,
+              "explanation": "DNA stores hereditary genetic information in cells.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which particle has a negative electric charge?",
+              "options": [
+                "Proton",
+                "Neutron",
+                "Electron",
+                "Photon"
+              ],
+              "answer": 2,
+              "explanation": "Electrons carry a negative elementary electric charge.",
+              "difficulty": "Easy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "name": "Mathematics",
+      "code": "MTH",
+      "description": "Numbers, logic, and proof.",
+      "quizzes": [
+        {
+          "id": "math-foundations",
+          "title": "Math Foundations",
+          "description": "Arithmetic, algebra, geometry, and patterns.",
+          "duration": 300,
+          "questions": [
+            {
+              "question": "What is 15% of 200?",
+              "options": [
+                "15",
+                "20",
+                "30",
+                "40"
+              ],
+              "answer": 2,
+              "explanation": "0.15 × 200 = 30.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is the value of 7 × 8?",
+              "options": [
+                "48",
+                "54",
+                "56",
+                "64"
+              ],
+              "answer": 2,
+              "explanation": "7 multiplied by 8 equals 56.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "If x + 9 = 17, what is x?",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "answer": 2,
+              "explanation": "Subtract 9 from both sides: x = 8.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is the area of a rectangle 5 units by 4 units?",
+              "options": [
+                "9",
+                "18",
+                "20",
+                "25"
+              ],
+              "answer": 2,
+              "explanation": "Area = length × width = 5 × 4 = 20 square units.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is the next number in the sequence 2, 4, 8, 16, ...?",
+              "options": [
+                "20",
+                "24",
+                "30",
+                "32"
+              ],
+              "answer": 3,
+              "explanation": "Each term doubles, so the next term is 32.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is the square root of 144?",
+              "options": [
+                "10",
+                "11",
+                "12",
+                "14"
+              ],
+              "answer": 2,
+              "explanation": "12 × 12 = 144.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which fraction is equal to 0.75?",
+              "options": [
+                "1/2",
+                "2/3",
+                "3/4",
+                "4/5"
+              ],
+              "answer": 2,
+              "explanation": "3 divided by 4 equals 0.75.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "A triangle has angles 40° and 60°. What is the third angle?",
+              "options": [
+                "70°",
+                "80°",
+                "90°",
+                "100°"
+              ],
+              "answer": 1,
+              "explanation": "Triangle angles total 180°, so 180 − 40 − 60 = 80°.",
+              "difficulty": "Medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "computer",
+      "name": "Computer Science",
+      "code": "CS",
+      "description": "Algorithms, systems, data, and theory.",
+      "quizzes": [
+        {
+          "id": "cs-basics",
+          "title": "Computer Science Basics",
+          "description": "Core concepts from algorithms, networks, and computing.",
+          "duration": 300,
+          "questions": [
+            {
+              "question": "What does CPU stand for?",
+              "options": [
+                "Central Processing Unit",
+                "Computer Personal Utility",
+                "Core Program Unit",
+                "Central Program User"
+              ],
+              "answer": 0,
+              "explanation": "CPU stands for Central Processing Unit, the primary processor in a computer.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which data structure follows FIFO order?",
+              "options": [
+                "Stack",
+                "Queue",
+                "Tree",
+                "Graph"
+              ],
+              "answer": 1,
+              "explanation": "A queue is first-in, first-out (FIFO).",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is binary 1010 in decimal?",
+              "options": [
+                "8",
+                "9",
+                "10",
+                "12"
+              ],
+              "answer": 2,
+              "explanation": "1010₂ = 8 + 2 = 10.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which protocol is commonly used to transfer web pages securely?",
+              "options": [
+                "HTTP",
+                "HTTPS",
+                "FTP",
+                "SMTP"
+              ],
+              "answer": 1,
+              "explanation": "HTTPS is HTTP secured with TLS.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What does RAM primarily provide?",
+              "options": [
+                "Permanent storage",
+                "Temporary working memory",
+                "Internet access",
+                "Power conversion"
+              ],
+              "answer": 1,
+              "explanation": "RAM provides fast, temporary storage for active programs and data.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which is a lossless image format?",
+              "options": [
+                "JPEG",
+                "PNG",
+                "MP3",
+                "AAC"
+              ],
+              "answer": 1,
+              "explanation": "PNG supports lossless image compression.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is an algorithm?",
+              "options": [
+                "A programming language",
+                "A step-by-step procedure",
+                "A computer brand",
+                "A file format"
+              ],
+              "answer": 1,
+              "explanation": "An algorithm is a defined sequence of steps for solving a problem.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which number system uses only 0 and 1?",
+              "options": [
+                "Decimal",
+                "Hexadecimal",
+                "Binary",
+                "Octal"
+              ],
+              "answer": 2,
+              "explanation": "Binary is a base-2 number system using 0 and 1.",
+              "difficulty": "Easy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "programming",
+      "name": "Programming",
+      "code": "DEV",
+      "description": "Code, logic, debugging, and software craft.",
+      "quizzes": [
+        {
+          "id": "programming-core",
+          "title": "Programming Core",
+          "description": "Language-agnostic concepts for developers and learners.",
+          "duration": 300,
+          "questions": [
+            {
+              "question": "Which keyword usually declares a constant in modern JavaScript?",
+              "options": [
+                "constant",
+                "const",
+                "fixed",
+                "static"
+              ],
+              "answer": 1,
+              "explanation": "JavaScript uses const for bindings that cannot be reassigned.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What does DRY stand for in software development?",
+              "options": [
+                "Do Repeat Yourself",
+                "Don't Repeat Yourself",
+                "Data Runs Yearly",
+                "Debug Repeatedly, Yes"
+              ],
+              "answer": 1,
+              "explanation": "DRY encourages avoiding unnecessary duplication in code.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is a bug?",
+              "options": [
+                "A feature request",
+                "A programming error",
+                "A database",
+                "A compiler"
+              ],
+              "answer": 1,
+              "explanation": "A bug is an error or defect that causes software to behave incorrectly.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which HTTP status code means Not Found?",
+              "options": [
+                "200",
+                "301",
+                "404",
+                "500"
+              ],
+              "answer": 2,
+              "explanation": "HTTP 404 indicates that the requested resource could not be found.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is version control primarily used for?",
+              "options": [
+                "Editing images",
+                "Tracking changes to files",
+                "Compressing videos",
+                "Hosting email"
+              ],
+              "answer": 1,
+              "explanation": "Version control records changes and supports collaboration and rollback.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which concept hides implementation details behind an interface?",
+              "options": [
+                "Abstraction",
+                "Duplication",
+                "Compilation",
+                "Serialization"
+              ],
+              "answer": 0,
+              "explanation": "Abstraction exposes relevant behavior while hiding unnecessary implementation detail.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "What is JSON mainly used for?",
+              "options": [
+                "Styling pages",
+                "Structured data interchange",
+                "Compiling code",
+                "Rendering video"
+              ],
+              "answer": 1,
+              "explanation": "JSON is a text format commonly used to represent and exchange structured data.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What does an infinite loop do?",
+              "options": [
+                "Runs once",
+                "Stops immediately",
+                "Keeps running until interrupted",
+                "Deletes the program"
+              ],
+              "answer": 2,
+              "explanation": "An infinite loop has no terminating condition that is reached during execution.",
+              "difficulty": "Easy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "code": "HIS",
+      "description": "People, places, eras, and turning points.",
+      "quizzes": [
+        {
+          "id": "history-highlights",
+          "title": "History Highlights",
+          "description": "A quick tour through major historical events and eras.",
+          "duration": 300,
+          "questions": [
+            {
+              "question": "The ancient Olympic Games originated in which civilization?",
+              "options": [
+                "Roman",
+                "Greek",
+                "Egyptian",
+                "Mayan"
+              ],
+              "answer": 1,
+              "explanation": "The ancient Olympic Games were held in Olympia in ancient Greece.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "The printing press is strongly associated with which inventor in Europe?",
+              "options": [
+                "Galileo Galilei",
+                "Johannes Gutenberg",
+                "Isaac Newton",
+                "Leonardo da Vinci"
+              ],
+              "answer": 1,
+              "explanation": "Gutenberg developed a practical movable-type printing system in Europe.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "The Great Wall is located in which country?",
+              "options": [
+                "Japan",
+                "China",
+                "India",
+                "Mongolia"
+              ],
+              "answer": 1,
+              "explanation": "The Great Wall is a series of fortifications across northern China.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which civilization built Machu Picchu?",
+              "options": [
+                "Aztec",
+                "Maya",
+                "Inca",
+                "Phoenician"
+              ],
+              "answer": 2,
+              "explanation": "Machu Picchu was built by the Inca civilization in the Andes.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "The Renaissance began in which region?",
+              "options": [
+                "Northern Europe",
+                "Italy",
+                "West Africa",
+                "South America"
+              ],
+              "answer": 1,
+              "explanation": "The Renaissance began in Italian city-states before spreading across Europe.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "Which ancient people developed cuneiform writing?",
+              "options": [
+                "Sumerians",
+                "Vikings",
+                "Spartans",
+                "Hittites"
+              ],
+              "answer": 0,
+              "explanation": "Sumerians of ancient Mesopotamia developed one of the earliest known writing systems.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "The Silk Road connected East Asia most notably with which broad region?",
+              "options": [
+                "The Americas",
+                "Europe and the Mediterranean",
+                "Australia",
+                "Antarctica"
+              ],
+              "answer": 1,
+              "explanation": "The Silk Road was a network of routes linking China and other Asian regions with the Middle East and Europe.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which empire was centered in Constantinople for much of its history?",
+              "options": [
+                "Byzantine Empire",
+                "Mali Empire",
+                "Mongol Empire",
+                "Aztec Empire"
+              ],
+              "answer": 0,
+              "explanation": "Constantinople was the capital of the Byzantine Empire.",
+              "difficulty": "Medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "name": "Geography",
+      "code": "GEO",
+      "description": "Maps, countries, landscapes, and our planet.",
+      "quizzes": [
+        {
+          "id": "geo-explorer",
+          "title": "Geography Explorer",
+          "description": "Countries, capitals, physical geography, and maps.",
+          "duration": 300,
+          "questions": [
+            {
+              "question": "What is the capital of Australia?",
+              "options": [
+                "Sydney",
+                "Melbourne",
+                "Canberra",
+                "Perth"
+              ],
+              "answer": 2,
+              "explanation": "Canberra is Australia's capital city.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which is the largest continent by area?",
+              "options": [
+                "Africa",
+                "Asia",
+                "Europe",
+                "North America"
+              ],
+              "answer": 1,
+              "explanation": "Asia is the largest continent by both area and population.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which river is traditionally considered the longest in South America?",
+              "options": [
+                "Amazon",
+                "Nile",
+                "Danube",
+                "Yangtze"
+              ],
+              "answer": 0,
+              "explanation": "The Amazon River is the dominant river system of South America.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which country has the city of Marrakech?",
+              "options": [
+                "Morocco",
+                "Portugal",
+                "Peru",
+                "Greece"
+              ],
+              "answer": 0,
+              "explanation": "Marrakech is a major city in Morocco.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which imaginary line divides Earth into Northern and Southern Hemispheres?",
+              "options": [
+                "Prime Meridian",
+                "Equator",
+                "Tropic of Cancer",
+                "International Date Line"
+              ],
+              "answer": 1,
+              "explanation": "The Equator is at 0° latitude and separates the two hemispheres.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which desert covers much of northern Africa?",
+              "options": [
+                "Gobi",
+                "Atacama",
+                "Sahara",
+                "Kalahari"
+              ],
+              "answer": 2,
+              "explanation": "The Sahara stretches across much of northern Africa.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which country is shaped roughly like a boot?",
+              "options": [
+                "Italy",
+                "Norway",
+                "Chile",
+                "Thailand"
+              ],
+              "answer": 0,
+              "explanation": "Italy's peninsula is famously described as boot-shaped.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is the smallest country in the world by area?",
+              "options": [
+                "Monaco",
+                "Vatican City",
+                "Maldives",
+                "San Marino"
+              ],
+              "answer": 1,
+              "explanation": "Vatican City is the world's smallest sovereign state by area.",
+              "difficulty": "Medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "code": "ENG",
+      "description": "Vocabulary, grammar, and clear communication.",
+      "quizzes": [
+        {
+          "id": "english-essentials",
+          "title": "English Essentials",
+          "description": "Grammar, vocabulary, usage, and sentence sense.",
+          "duration": 300,
+          "questions": [
+            {
+              "question": "Choose the correctly spelled word.",
+              "options": [
+                "Accomodate",
+                "Acommodate",
+                "Accommodate",
+                "Accomadate"
+              ],
+              "answer": 2,
+              "explanation": "The correct spelling is accommodate, with double c and double m.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which word is closest in meaning to 'brief'?",
+              "options": [
+                "Short",
+                "Loud",
+                "Ancient",
+                "Difficult"
+              ],
+              "answer": 0,
+              "explanation": "Brief commonly means short in duration or length.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which sentence uses an apostrophe correctly?",
+              "options": [
+                "The dogs tail is wagging.",
+                "The dog's tail is wagging.",
+                "The dogs' tail is wagging.",
+                "The dog's' tail is wagging."
+              ],
+              "answer": 1,
+              "explanation": "Dog's indicates possession by one dog.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "What is the past tense of 'go'?",
+              "options": [
+                "Goed",
+                "Gone",
+                "Went",
+                "Going"
+              ],
+              "answer": 2,
+              "explanation": "Went is the simple past form of go.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Which is a noun?",
+              "options": [
+                "Quickly",
+                "Happiness",
+                "Run",
+                "Blue"
+              ],
+              "answer": 1,
+              "explanation": "Happiness names a state or quality, so it is a noun.",
+              "difficulty": "Easy"
+            },
+            {
+              "question": "Choose the best completion: 'Neither answer ___ correct.'",
+              "options": [
+                "are",
+                "were",
+                "is",
+                "be"
+              ],
+              "answer": 2,
+              "explanation": "In standard usage, neither is singular, so 'is' agrees with it.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "What does 'ambiguous' mean?",
+              "options": [
+                "Having one clear meaning",
+                "Open to more than one interpretation",
+                "Extremely loud",
+                "Very old"
+              ],
+              "answer": 1,
+              "explanation": "Ambiguous language can reasonably be understood in more than one way.",
+              "difficulty": "Medium"
+            },
+            {
+              "question": "Which punctuation mark normally ends a direct question?",
+              "options": [
+                "Comma",
+                "Period",
+                "Colon",
+                "Question mark"
+              ],
+              "answer": 3,
+              "explanation": "A direct question normally ends with a question mark.",
+              "difficulty": "Easy"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

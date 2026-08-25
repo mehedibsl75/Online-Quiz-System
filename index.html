@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Online Quiz System is a fast, self-contained online quiz system with timed quizzes, instant grading, answer review, and local quiz history.">
+  <meta name="theme-color" content="#192331">
+  <title>Online Quiz System</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="home"><span class="brand-mark">TB</span><span>Online Quiz System</span></a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#home" data-nav="home">Home</a>
+        <a href="#categories" data-nav="categories">Categories</a>
+        <a href="#history" data-nav="history">History</a>
+      </nav>
+      <button class="icon-btn" id="notificationBtn" aria-label="Show app information" title="About Online Quiz System">♢</button>
+    </header>
+
+    <main id="main" tabindex="-1"></main>
+
+    <footer class="site-footer">
+      <p>Online Quiz System — a self-contained quiz system. All data stays in your browser's local storage.</p>
+    </footer>
+  </div>
+
+  <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <div id="modalRoot"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
