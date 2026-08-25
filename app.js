@@ -1,8 +1,8 @@
 const STORAGE = {
-  history: "testbook.history.v1",
-  progress: "testbook.progress.v1",
-  prefs: "testbook.preferences.v1",
-  lastQuiz: "testbook.lastQuiz.v1"
+  history: "Online Quiz System.history.v1",
+  progress: "Online Quiz System.progress.v1",
+  prefs: "Online Quiz Systemk.preferences.v1",
+  lastQuiz: "Online Quiz System.lastQuiz.v1"
 };
 
 const state = {
@@ -65,13 +65,13 @@ function toast(message, type = "info") {
   toastRegion.replaceChildren(node);
   state.toastTimer = setTimeout(() => node.remove(), 3300);
 }
-function setTitle(title) { document.title = `${title} — Testbook`; }
+function setTitle(title) { document.title = `${title} — Online Quiz System`; }
 function navigate(hash) { location.hash = hash; }
 function updateNav(active) {
   document.querySelectorAll("[data-nav]").forEach(a => a.classList.toggle("active", a.dataset.nav === active));
 }
 function renderLoading() {
-  main.innerHTML = `<section class="page loading"><div class="skeleton" style="width:220px;margin:0 auto 15px"></div><div class="skeleton" style="width:360px;height:30px;margin:0 auto 15px"></div><p>Loading Testbook…</p></section>`;
+  main.innerHTML = `<section class="page loading"><div class="skeleton" style="width:220px;margin:0 auto 15px"></div><div class="skeleton" style="width:360px;height:30px;margin:0 auto 15px"></div><p>Loading Online Quiz System…</p></section>`;
 }
 function formatTime(seconds) {
   const s = Math.max(0, Math.floor(seconds));
